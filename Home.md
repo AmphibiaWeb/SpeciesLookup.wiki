@@ -4,3 +4,4 @@ Welcome to the Finder wiki!
 # Main ideas
 ## Relevant Papers
 https://en.wikipedia.org/wiki/Point_in_polygon
+Ray Casting Algorithm
