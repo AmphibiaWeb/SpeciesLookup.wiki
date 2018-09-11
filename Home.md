@@ -4,7 +4,7 @@ Welcome to the Finder wiki!
 # Main ideas
 https://rosettacode.org/wiki/Ray-casting_algorithm#Python
 
-Use Ray Casting Algorithm to find the number of crossing 
+Use Ray Casting Algorithm to find the number of crossing and determine if the point lies inside the polygon
 ## Relevant Papers
 https://en.wikipedia.org/wiki/Point_in_polygon
 Ray Casting Algorithm
