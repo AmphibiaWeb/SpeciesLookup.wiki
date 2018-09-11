@@ -14,4 +14,4 @@ Ray Casting Algorithm for finding point inside a polygon
 
 https://eujournal.org/index.php/esj/article/viewFile/8056/7762
 
-Fastest language to read XML files
+Fastest language to read XML files. Python might be the best language to do this
