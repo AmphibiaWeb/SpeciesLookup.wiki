@@ -9,4 +9,8 @@ Use Ray Casting Algorithm to find the number of crossing and determine if the po
 Possibly parallelize this process to speed up the program
 ## Relevant Papers
 https://en.wikipedia.org/wiki/Point_in_polygon
-Ray Casting Algorithm
+
+Ray Casting Algorithm for finding point inside a polygon
+
+https://eujournal.org/index.php/esj/article/viewFile/8056/7762
+Which language is fastest to read XML files
