@@ -2,6 +2,8 @@ Welcome to the Finder wiki!
 # Update
 9/10/2018 Repo created!
 # Main ideas
+https://rosettacode.org/wiki/Ray-casting_algorithm#Python
+Use Ray Casting Algorithm to find the number of crossing 
 ## Relevant Papers
 https://en.wikipedia.org/wiki/Point_in_polygon
 Ray Casting Algorithm
