@@ -1,14 +1,20 @@
 Welcome to the Finder wiki!
 # Update
-9/10/2018 Repo created!
+9/10/2018 
+
+Repo created!
 
 11/12/2018
+
 Apache server on RaspberryPi is working with the configuration file. Testing complete! 
 
 10/9/2018
+
 Flask testing is pretty good. The web api seems to be working
 
-9/25/2018 Ray casting algorithm implemented and tested
+9/25/2018 
+
+Ray casting algorithm implemented and tested
 The main brick wall is kml parsing. All the libraries are relatively outdated. 
 Also there are a few kmls that contain inner boundary which would require some slight modifications on ray casting method
 # Main ideas
