@@ -2,6 +2,9 @@ Welcome to the Finder wiki!
 # Update
 9/10/2018 Repo created!
 
+11/12/2018
+Apache server on RaspberryPi is working with the configuration file. Testing complete! 
+
 10/9/2018
 Flask testing is pretty good. The web api seems to be working
 
